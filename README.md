@@ -4,7 +4,7 @@
 
 **Full Stack Developer · Backend-oriented · Henry Bootcamp Graduate**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernán-ramiro-albornoz-156b30399)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernan-ramiro-albornoz/)
 [![Email](https://img.shields.io/badge/hralborn@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hralborn@hotmail.com)
 ![Location](https://img.shields.io/badge/San_Miguel_de_Tucumán,_AR-7C3AED?style=for-the-badge)
 
@@ -87,7 +87,7 @@ Gestor de tareas estilo kanban con **drag & drop** (dnd-kit). Autenticación y p
 
 ¿Tenés un proyecto o una vacante donde pueda sumar? Escribime — me contactás en un clic.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernán-ramiro-albornoz-156b30399)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernan-ramiro-albornoz/)
 [![Email](https://img.shields.io/badge/Escribime-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hralborn@hotmail.com)
 
 ---
@@ -165,7 +165,7 @@ A kanban-style task manager with **drag & drop** (dnd-kit). Firebase auth and pe
 
 Have a project or an opening where I could contribute? Reach out — I'm one click away.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernán-ramiro-albornoz-156b30399)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernan-ramiro-albornoz/)
 [![Email](https://img.shields.io/badge/Reach_out-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hralborn@hotmail.com)
 
 <!--
