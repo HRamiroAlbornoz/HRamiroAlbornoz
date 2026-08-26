@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hernan-ramiro-albornoz/)
 [![Email](https://img.shields.io/badge/hralborn@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hralborn@hotmail.com)
-![Location](https://img.shields.io/badge/San_Miguel_de_Tucumán,_AR-7C3AED?style=for-the-badge)
+[![Location](https://img.shields.io/badge/San_Miguel_de_Tucumán,_AR-7C3AED?style=for-the-badge)](https://www.google.com/maps/search/?api=1&query=San+Miguel+de+Tucum%C3%A1n%2C+Argentina)
 
 **[🇦🇷 Español](#español) · [🇬🇧 English](#english)**
 
